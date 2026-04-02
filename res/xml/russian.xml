@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    RiverGod OS - Русская раскладка клавиатуры
+    Стандартная ЙЦУКЕН
+-->
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android"
+    android:keyWidth="10%p"
+    android:keyHeight="58dp"
+    android:horizontalGap="0px"
+    android:verticalGap="0px">
+
+    <!-- Ряд 1: й ц у к е н г ш щ з х ъ -->
+    <Row>
+        <Key android:codes="1081" android:keyLabel="й" android:keyEdgeFlags="left"/>
+        <Key android:codes="1094" android:keyLabel="ц"/>
+        <Key android:codes="1091" android:keyLabel="у"/>
+        <Key android:codes="1082" android:keyLabel="к"/>
+        <Key android:codes="1077" android:keyLabel="е"/>
+        <Key android:codes="1085" android:keyLabel="н"/>
+        <Key android:codes="1075" android:keyLabel="г"/>
+        <Key android:codes="1096" android:keyLabel="ш"/>
+        <Key android:codes="1097" android:keyLabel="щ"/>
+        <Key android:codes="1079" android:keyLabel="з"/>
+        <Key android:codes="1093" android:keyLabel="х"/>
+        <Key android:codes="1098" android:keyLabel="ъ" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Ряд 2: ф ы в а п р о л д ж э -->
+    <Row>
+        <Key android:codes="1092" android:keyLabel="ф" android:keyEdgeFlags="left" android:horizontalGap="4%p"/>
+        <Key android:codes="1099" android:keyLabel="ы"/>
+        <Key android:codes="1074" android:keyLabel="в"/>
+        <Key android:codes="1072" android:keyLabel="а"/>
+        <Key android:codes="1087" android:keyLabel="п"/>
+        <Key android:codes="1088" android:keyLabel="р"/>
+        <Key android:codes="1086" android:keyLabel="о"/>
+        <Key android:codes="1083" android:keyLabel="л"/>
+        <Key android:codes="1076" android:keyLabel="д"/>
+        <Key android:codes="1078" android:keyLabel="ж"/>
+        <Key android:codes="1101" android:keyLabel="э" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Ряд 3: Shift я ч с м и т ь б ю . Del -->
+    <Row>
+        <Key
+            android:codes="-1"
+            android:keyLabel="⇧"
+            android:keyWidth="15%p"
+            android:isModifier="true"
+            android:isSticky="true"
+            android:keyEdgeFlags="left"/>
+        <Key android:codes="1103" android:keyLabel="я"/>
+        <Key android:codes="1095" android:keyLabel="ч"/>
+        <Key android:codes="1089" android:keyLabel="с"/>
+        <Key android:codes="1084" android:keyLabel="м"/>
+        <Key android:codes="1080" android:keyLabel="и"/>
+        <Key android:codes="1090" android:keyLabel="т"/>
+        <Key android:codes="1100" android:keyLabel="ь"/>
+        <Key android:codes="1073" android:keyLabel="б"/>
+        <Key android:codes="1102" android:keyLabel="ю"/>
+        <Key android:codes="46"   android:keyLabel="."/>
+        <Key
+            android:codes="-5"
+            android:keyLabel="⌫"
+            android:keyWidth="15%p"
+            android:isRepeatable="true"
+            android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Ряд 4: ?123 EN Пробел . Enter -->
+    <Row android:rowEdgeFlags="bottom">
+        <Key
+            android:codes="-2"
+            android:keyLabel="?123"
+            android:keyWidth="15%p"
+            android:keyEdgeFlags="left"/>
+        <Key
+            android:codes="-100"
+            android:keyLabel="EN"
+            android:keyWidth="12%p"/>
+        <Key
+            android:codes="32"
+            android:keyLabel=" "
+            android:keyWidth="46%p"
+            android:isModifier="true"/>
+        <Key android:codes="44" android:keyLabel="," android:keyWidth="12%p"/>
+        <Key
+            android:codes="-4"
+            android:keyLabel="↵"
+            android:keyWidth="15%p"
+            android:keyEdgeFlags="right"/>
+    </Row>
+
+</Keyboard>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.rivergod.keyboard"
+    android:versionCode="1"
+    android:versionName="1.0-Frost">
+
+    <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="33"/>
+
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+
+    <application
+        android:label="@string/keyboard_name"
+        android:icon="@mipmap/ic_keyboard"
+        android:theme="@style/RiverGodKeyboardTheme">
+
+        <service
+            android:name=".RiverGodKeyboard"
+            android:label="@string/keyboard_name"
+            android:permission="android.permission.BIND_INPUT_METHOD"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.view.InputMethod"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/input_method"/>
+        </service>
+
+        <activity
+            android:name=".KeyboardSettingsActivity"
+            android:label="@string/keyboard_settings"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>
